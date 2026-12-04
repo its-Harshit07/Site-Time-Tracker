@@ -1,11 +1,21 @@
 {
   "manifest_version": 3,
+  "id": "deb8745d-6390-4c85-a439-ba407718c6bf",
   "name": "Site Time Tracker",
   "version": "1.0",
   "description": "Tracks time spent on each website.",
   "permissions": ["storage"],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "data_collection_permissions": {
+        "collects": false,
+        "uses": false
+      }
+    }
   },
   "content_scripts": [
     {
