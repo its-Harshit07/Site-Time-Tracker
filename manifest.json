@@ -3,7 +3,7 @@
   "name": "Site Time Tracker",
   "version": "1.0",
   "description": "Tracks time spent on each website.",
-  "permissions": ["storage", "tabs"],
+  "permissions": ["storage"],
   "background": {
     "service_worker": "background.js"
   },
