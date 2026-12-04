@@ -11,9 +11,9 @@
   },
   "browser_specific_settings": {
     "gecko": {
+      "id": "@site-time-tracker",
       "data_collection_permissions": {
-        "collects": false,
-        "uses": false
+        "required": ["none"]
       }
     }
   },
