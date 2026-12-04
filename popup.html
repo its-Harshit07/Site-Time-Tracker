@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Time Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Site Time Tracker</h1>
+    <div class="tabs">
+      <button class="tab-btn active" data-range="today">Today</button>
+      <button class="tab-btn" data-range="week">Past 7 Days</button>
+    </div>
+    <div id="stats-container"></div>
+    <div class="footer">
+      <span id="total-time">Total: 0m today</span>
+      <button id="clear-btn">Clear Data</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
